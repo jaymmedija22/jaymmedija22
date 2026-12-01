@@ -18,7 +18,7 @@ New Era University
 
 ## 📜 Certifications
 
-- Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate
+- [Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=9BC48A1A98C42D818176DD9DE2A2E792004AEE8052A02B8AD673EC9EFA2D9C33)
 - Oracle Cloud Data Management 2023 Certified Foundations Associate
 - Oracle Cloud Infrastructure 2023 Certified Foundations Associate
 - SQL and Relational Databases 101
