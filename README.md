@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Jay M A. Medija! 👋
 
-<!--
-**jaymmedija22/jaymmedija22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BS Information Technology Student | Aspiring IT Professional
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+I am Jay M A. Medija, with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in technology started when I took the **Bachelor of Science in Information Technology** program.
+
+I am passionate about learning new technologies, improving my programming skills, and developing solutions that make a difference.
+
+## 🎓 Education
+
+**Bachelor of Science in Information Technology**  
+New Era University  
+2021 – Present
+
+## 📜 Certifications
+
+- Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate
+- Oracle Cloud Data Management 2023 Certified Foundations Associate
+- Oracle Cloud Infrastructure 2023 Certified Foundations Associate
+- SQL and Relational Databases 101
+
+## 🛠️ Skill Sets
+
+**Programming Languages**
+- Java
+- JavaScript
+
+**Databases**
+- IBM DB2 Cloud
+
+**Tools & Technologies**
+- Lucidchart
+- Jaspersoft Studio
+- Eclipse
+- HTML
+
+## 📫 Contact Me
+
+- **Email:** [juandelacruz@gmail.com](mailto:jaymmedija21@gmail.com)
+
+---
+
+*Turning ideas into solutions through code and continuous learning.*
