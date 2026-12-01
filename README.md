@@ -40,7 +40,7 @@ New Era University
 
 ## 📫 Contact Me
 
-- **Email:** [juandelacruz@gmail.com](mailto:jaymmedija21@gmail.com)
+- **Email:** [jaymmedija21@gmail.com](mailto:jaymmedija21@gmail.com)
 
 ---
 
